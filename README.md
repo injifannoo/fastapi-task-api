@@ -51,7 +51,7 @@ tests/
 └── __init__.py
 ```
 
-##Features
+## Features
 
 - FastAPI REST API
 - User management
@@ -66,13 +66,13 @@ tests/
 - Automated tests with Pytest
 - Interactive Swagger API documentation
 
-````
 ## API
+
 Root Endpoint
 
 ```bash
 GET /
-````
+```
 
 Response:
 
@@ -120,9 +120,10 @@ http://localhost:8000/docs
 
 OpenAPI JSON:
 
-````bash
+```bash
 http://localhost:8000/openapi.json
-``
+```
+
 ## Requirements
 
 Before running the project, install:
@@ -130,17 +131,19 @@ Before running the project, install:
 - Python 3.12+
 - Docker Desktop
 - Docker Compose
+
 ## Environment Variables
 
 Create a .env file in the project root.
 
 Example:
+
 ```bash
 POSTGRES_USER=postgres
 POSTGRES_PASSWORD=password
 POSTGRES_DB=taskdb
 DATABASE_URL=postgresql://postgres:password@localhost:5432/taskdb
-````
+```
 
 For Docker Compose, the API container automatically uses the PostgreSQL service name:
 
@@ -203,7 +206,7 @@ http://localhost:8000
 http://localhost:8000/docs
 ```
 
-Running Tests
+## Running Tests
 
 Run the tests inside the API container:
 
